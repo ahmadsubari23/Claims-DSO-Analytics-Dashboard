@@ -83,7 +83,7 @@ Displays the distribution of claims across Tier 1, Tier 2, and Tier 3, providing
 
 Monitors claim progress throughout the workflow while calculating Days Sales Outstanding (DSO) and highlighting overdue cases using conditional formatting.
 
-![DSO Analysis](dso-analysis-dashboard.png)
+![DSO Analysis](dso-analysis-dashboard.jpg)
 
 ---
 
@@ -91,7 +91,7 @@ Monitors claim progress throughout the workflow while calculating Days Sales Out
 
 Centralized operational claim database used as the primary source for DSO analysis and management reporting.
 
-![Case Management](dso-case-management.png)
+![Case Management](dso-case-management.jpg)
 
 ---
 
@@ -99,7 +99,7 @@ Centralized operational claim database used as the primary source for DSO analys
 
 Compares outstanding claims and DSO status between two reporting periods to evaluate operational improvements.
 
-![DSO Comparison](dso-comparison-dashboard.png)
+![DSO Comparison](dso-comparison-dashboard.jpg)
 
 ---
 
@@ -107,7 +107,7 @@ Compares outstanding claims and DSO status between two reporting periods to eval
 
 Compares workflow stages between the beginning and end of the reporting period, measuring operational progress and process efficiency.
 
-![Workflow Stage](workflow-stage-performance-summary.png)
+![Workflow Stage](workflow-stage-performance-summary.jpg)
 
 ---
 
