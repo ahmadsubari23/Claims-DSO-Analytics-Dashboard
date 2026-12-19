@@ -75,7 +75,7 @@ The dashboard provides:
 
 Displays the distribution of claims across Tier 1, Tier 2, and Tier 3, providing an overview of workload allocation.
 
-![Claims Distribution](claims-distribution-by-tier.png)
+![Claims Distribution](claims-distribution-by-tier.jpg)
 
 ---
 
